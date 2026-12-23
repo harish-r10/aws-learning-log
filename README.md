@@ -12,7 +12,7 @@ My path from IT & Automation to Cloud/DevOps engineer. One section per week: wha
 - Linux users, groups and a shared team folder using setgid
 - An IAM role that lets the instance read S3 with no access keys stored on it
 
-### Key concepts (in my own words)
+### Key concepts
 - Root user vs IAM user:
 - Users, groups and policies:
 - Policy JSON (Effect, Action, Resource):
